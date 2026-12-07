@@ -1,0 +1,6 @@
+server.py
+tests
+Dockerfile
+.dockerignore
+FUNDING.md
+data
